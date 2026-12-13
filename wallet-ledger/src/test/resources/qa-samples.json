@@ -1,0 +1,22 @@
+[
+  {"question": "How much did I send to Rahul last month?",
+   "llm": {"type": 1, "counterparty": "Rahul", "from": "2026-08-01", "to": "2026-08-31"}, "expected": 12000},
+  {"question": "How much did I send to Priya in August?",
+   "llm": {"type": 1, "counterparty": "Priya", "from": "2026-08-01", "to": "2026-08-31"}, "expected": 3000},
+  {"question": "What's the total I've sent Rahul since the start of August?",
+   "llm": {"type": 1, "counterparty": "Rahul", "from": "2026-08-01", "to": "2026-09-30"}, "expected": 16000},
+  {"question": "How much did I receive in August?",
+   "llm": {"type": 2, "counterparty": null, "from": "2026-08-01", "to": "2026-08-31"}, "expected": 2500},
+  {"question": "How much did Priya pay me in September?",
+   "llm": {"type": 2, "counterparty": "Priya", "from": "2026-09-01", "to": "2026-09-30"}, "expected": 1500},
+  {"question": "What was my largest transfer in August?",
+   "llm": {"type": 3, "counterparty": null, "from": "2026-08-01", "to": "2026-08-31"}, "expected": 7000},
+  {"question": "How many transfers did I have in August?",
+   "llm": {"type": 4, "counterparty": null, "from": "2026-08-01", "to": "2026-08-31"}, "expected": 5},
+  {"question": "How many times did Rahul and I exchange money between July and September?",
+   "llm": {"type": 4, "counterparty": "Rahul", "from": "2026-07-01", "to": "2026-09-30"}, "expected": 4},
+  {"question": "Biggest transfer with Priya this year?",
+   "llm": {"type": 3, "counterparty": "Priya", "from": "2026-01-01", "to": "2026-12-31"}, "expected": 3000},
+  {"question": "How much money came in during July?",
+   "llm": {"type": 2, "counterparty": null, "from": "2026-07-01", "to": "2026-07-31"}, "expected": 100000}
+]
